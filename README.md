@@ -17,9 +17,10 @@ Place `cahier.sty` next to your `.tex` file and save this example as `source.tex
 ```latex
 \documentclass[12pt,a4paper]{article}
 \usepackage{cahier}
+\usepackage{lipsum}
 
 \begin{document}
- This is a test.
+  \lipsum[1-2]
 \end{document}
 ```
 
