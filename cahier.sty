@@ -1,0 +1,43 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{cahier}[2026/12/09 Handwriting paper page setup]
+
+% Page layout and drawing dependencies.
+\RequirePackage[left=3.05cm,right=1cm,top=2.26cm,bottom=2cm]{geometry}
+\RequirePackage{tikz}
+\usetikzlibrary{calc}
+\RequirePackage{transparent}
+\RequirePackage[default]{frcursive}
+\RequirePackage{eso-pic}
+
+% Ruled handwriting-paper background.
+\AddToShipoutPictureBG{%
+  {\transparent{.5}%
+    \begin{tikzpicture}[remember picture,overlay]
+      \foreach \i in {2,2.2,...,28}
+        \draw[line width=1pt,blue!10!white]
+          ([shift={(0,\i)}]current page.south west) --
+          ([shift={(0,\i)}]current page.south east);
+
+      \foreach \x in {3,...,27}
+        \draw[line width=1pt,violet!40!white]
+          ([shift={(0,\x)}]current page.south west) --
+          ([shift={(0,\x)}]current page.south east);
+
+      \foreach \t in {4,5,...,20}
+        \draw[line width=1pt,violet!30!white]
+          ([shift={(\t,-1)}]current page.south west) --
+          ([shift={(\t,1)}]current page.north west);
+
+      \draw[line width=1pt,red!80!black]
+        ([shift={(3,-1)}]current page.south west) --
+        ([shift={(3,1)}]current page.north west);
+    \end{tikzpicture}%
+  }%
+}
+
+% Document-wide defaults from the original preamble.
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\AtBeginDocument{\setlength{\baselineskip}{1cm}}
+
+\endinput
