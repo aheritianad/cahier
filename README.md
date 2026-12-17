@@ -20,7 +20,13 @@ Place `cahier.sty` next to your `.tex` file and save this example as `source.tex
 \usepackage{lipsum}
 
 \begin{document}
-  \lipsum[1-2]
+
+\lipsum[1]
+\begin{equation}
+  E = mc^2
+\end{equation}
+\lipsum[2]
+
 \end{document}
 ```
 
