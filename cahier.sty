@@ -7,6 +7,8 @@
 \RequirePackage{transparent}
 \RequirePackage[default]{frcursive}
 \RequirePackage{eso-pic}
+\RequirePackage{enumitem}
+
 
 \AddToShipoutPictureBG{%
   {\transparent{.5}%
@@ -42,12 +44,23 @@
 \setlength{\parindent}{0pt}
 \AtBeginDocument{
   \setlength{\baselineskip}{1cm}
+
   \setlength{\lineskip}{0pt}
   \setlength{\lineskiplimit}{0pt}
+
   \setlength{\abovedisplayskip}{0pt}
   \setlength{\belowdisplayskip}{0pt}
   \setlength{\abovedisplayshortskip}{0pt}
   \setlength{\belowdisplayshortskip}{0pt}
+
+  \setlist{
+    nosep,
+    itemsep=0pt,
+    parsep=0pt,
+    topsep=0pt,
+    partopsep=0pt,
+    leftmargin=1.2cm
+  }
 }
 
 \endinput
