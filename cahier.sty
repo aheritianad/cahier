@@ -10,56 +10,56 @@
 
 
 \AddToShipoutPictureBG{%
-  {\transparent{.5}%
-    \begin{tikzpicture}[remember picture,overlay]
-      \foreach \i in {1.5,1.75,...,27.75}
-      \draw[line width=1pt,blue!10!white]
-      ([shift={(0,\i)}]current page.south west) --
-        ([shift={(0,\i)}]current page.south east);
+	{\transparent{.5}%
+		\begin{tikzpicture}[remember picture,overlay]
+			\foreach \i in {1.5,1.75,...,27.75}
+			\draw[line width=1pt,blue!10!white]
+			([shift={(0,\i)}]current page.south west) --
+				([shift={(0,\i)}]current page.south east);
 
-      \foreach \x in {2,...,27}
-      \draw[line width=1pt,violet!40!white]
-      ([shift={(0,\x)}]current page.south west) --
-        ([shift={(0,\x)}]current page.south east);
+			\foreach \x in {2,...,27}
+			\draw[line width=1pt,violet!40!white]
+			([shift={(0,\x)}]current page.south west) --
+				([shift={(0,\x)}]current page.south east);
 
-      \foreach \x in {2.25,3.25,...,27.25}
-      \draw[line width=1pt,violet!15!white]
-      ([shift={(0,\x)}]current page.south west) --
-        ([shift={(0,\x)}]current page.south east);
+			\foreach \x in {2.25,3.25,...,27.25}
+			\draw[line width=1pt,violet!15!white]
+			([shift={(0,\x)}]current page.south west) --
+				([shift={(0,\x)}]current page.south east);
 
-      \foreach \t in {4,5,...,20}
-      \draw[line width=1pt,violet!30!white]
-      ([shift={(\t,-1)}]current page.south west) --
-        ([shift={(\t,1)}]current page.north west);
+			\foreach \t in {4,5,...,20}
+			\draw[line width=1pt,violet!30!white]
+			([shift={(\t,-1)}]current page.south west) --
+				([shift={(\t,1)}]current page.north west);
 
-      \draw[line width=1pt,red!80!black]
-      ([shift={(3,-1)}]current page.south west) --
-        ([shift={(3,1)}]current page.north west);
-    \end{tikzpicture}%
-  }%
+			\draw[line width=1pt,red!80!black]
+			([shift={(3,-1)}]current page.south west) --
+				([shift={(3,1)}]current page.north west);
+		\end{tikzpicture}%
+	}%
 }
 
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \AtBeginDocument{
-  \setlength{\baselineskip}{1cm}
+	\setlength{\baselineskip}{1cm}
 
-  \setlength{\lineskip}{0pt}
-  \setlength{\lineskiplimit}{0pt}
+	\setlength{\lineskip}{0pt}
+	\setlength{\lineskiplimit}{0pt}
 
-  \setlength{\abovedisplayskip}{0pt}
-  \setlength{\belowdisplayskip}{0pt}
-  \setlength{\abovedisplayshortskip}{0pt}
-  \setlength{\belowdisplayshortskip}{0pt}
+	\setlength{\abovedisplayskip}{0pt}
+	\setlength{\belowdisplayskip}{0pt}
+	\setlength{\abovedisplayshortskip}{0pt}
+	\setlength{\belowdisplayshortskip}{0pt}
 
-  \setlist{
-    nosep,
-    itemsep=0pt,
-    parsep=0pt,
-    topsep=0pt,
-    partopsep=0pt,
-    leftmargin=1.2cm
-  }
+	\setlist{
+		nosep,
+		itemsep=0pt,
+		parsep=0pt,
+		topsep=0pt,
+		partopsep=0pt,
+		leftmargin=1.2cm
+	}
 }
 
 \endinput
