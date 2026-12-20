@@ -20,6 +20,7 @@ Place `cahier.sty` next to your `.tex` file and save this example as `source.tex
 ```latex
 \documentclass[12pt,a4paper]{article}
 \usepackage{cahier}
+\usepackage[default]{frcursive}
 \usepackage{lipsum}
 
 \begin{document}
@@ -39,6 +40,7 @@ Place `cahier.cls` and `cahier.sty` next to your `.tex` file, then use `cahier` 
 
 ```latex
 \documentclass{cahier}
+\usepackage[default]{frcursive}
 \usepackage{lipsum}
 
 \begin{document}
